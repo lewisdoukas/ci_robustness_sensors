@@ -1,0 +1,29 @@
+{
+  "title": "Code and data for \"Assessing the Robustness of CNNs, Vision Transformers, and Hybrid Models for Critical Infrastructure Scene Classification Under Dataset, Label-Space, and Temporal Shifts\"",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Doukas, Ilias",
+      "affiliation": "National Technical University of Athens",
+      "orcid": "0009-0005-4349-2636"
+    },
+    {
+      "name": "Temenos, Anastasios",
+      "affiliation": "National Technical University of Athens"
+    },
+    {
+      "name": "Doulamis, Anastasios",
+      "affiliation": "National Technical University of Athens"
+    },
+    {
+      "name": "Doulamis, Nikolaos",
+      "affiliation": "National Technical University of Athens"
+    },
+    {
+      "name": "Kalogeras, Dimitris",
+      "affiliation": "Institue of Communication and Computer Systems"
+    }
+  ],
+  "description": "Reproduction notebook, data splits (including the 160-site multi-temporal NAIP dataset with spatially grouped folds) and per-run results for the cross-dataset, label-space and temporal robustness experiments."
+}
