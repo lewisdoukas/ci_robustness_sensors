@@ -2,7 +2,7 @@
 
 Code, data splits and results for:
 
-> I. Doukas, A. Temenos, A. Doulamis, N. Doulamis, D. Kalogeras. _Assessing the Robustness of CNNs, Vision Transformers, and Hybrid Models for Critical Infrastructure Scene Classification Under Dataset, Label-Space, and Temporal Shifts._ Sensors, 2026. DOI: [TBA]
+> I. Doukas, A. Temenos, A. Doulamis, N. Doulamis, D. Kalogeras. _Assessing the Robustness of CNNs, Vision Transformers, and Hybrid Models for Critical Infrastructure Scene Classification Under Dataset, Label-Space, and Temporal Shifts._ Submitted to _Sensors_ (under review)
 
 ## Contents
 
@@ -56,15 +56,9 @@ are listed in `requirements.txt`.
 
 ## Citation
 
-```
-@article{doukas2026robustness,
-  author  = {Doukas, Ilias and Temenos, Anastasios and Doulamis, Anastasios and Doulamis, Nikolaos and Kalogeras, Dimitris},
-  title   = {Assessing the Robustness of {CNNs}, Vision Transformers, and Hybrid Models for Critical Infrastructure Scene Classification Under Dataset, Label-Space, and Temporal Shifts},
-  journal = {Sensors},
-  year    = {2026},
-  doi     = {[TBA]}
-}
-```
+If you use this code or data, please cite this repository:
+
+    I. Doukas, A. Temenos, A. Doulamis, N. Doulamis, D. Kalogeras (2026). Code and data for "Assessing the Robustness of CNNs, Vision Transformers, and Hybrid Models for Critical Infrastructure Scene Classification Under Dataset, Label-Space, and Temporal Shifts".
 
 ## License
 
