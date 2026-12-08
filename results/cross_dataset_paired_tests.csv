@@ -1,0 +1,21 @@
+direction,metric,family,comparison,mean_diff,ci_low,ci_high,p,dz,p_holm
+NWPU2AID,ood_acc,main,rvit - vit,0.4373,-3.2213,4.0958,0.7567,0.1484,0.7567
+NWPU2AID,ood_acc,main,vit - resnet50,4.0072,1.5834,6.431,0.0101,2.0528,0.0202
+NWPU2AID,ood_acc,main,rvit - resnet50,4.4444,2.3045,6.5843,0.0045,2.5789,0.0135
+NWPU2AID,ood_acc,pretraining_control,deit_s - resnet50,2.3513,1.1136,3.5889,0.0062,2.3589,0.0124
+NWPU2AID,ood_acc,pretraining_control,vit - deit_s,1.6559,-1.6816,4.9934,0.2404,0.6161,0.2404
+NWPU2AID,ood_f1,main,rvit - vit,0.8399,-4.4649,6.1446,0.683,0.1966,0.683
+NWPU2AID,ood_f1,main,vit - resnet50,4.6957,1.1038,8.2877,0.0222,1.6232,0.0443
+NWPU2AID,ood_f1,main,rvit - resnet50,5.5356,2.4644,8.6067,0.0075,2.238,0.0224
+NWPU2AID,ood_f1,pretraining_control,deit_s - resnet50,3.4506,2.274,4.6273,0.0012,3.6413,0.0025
+NWPU2AID,ood_f1,pretraining_control,vit - deit_s,1.2451,-2.7675,5.2577,0.4375,0.3853,0.4375
+AID2NWPU,ood_acc,main,rvit - vit,-0.1857,-4.2038,3.8324,0.9041,-0.0574,0.9041
+AID2NWPU,ood_acc,main,vit - resnet50,2.3857,0.4558,4.3157,0.0265,1.5349,0.0795
+AID2NWPU,ood_acc,main,rvit - resnet50,2.2,-1.1524,5.5524,0.1425,0.8148,0.2851
+AID2NWPU,ood_acc,pretraining_control,deit_s - resnet50,1.1646,0.6222,1.707,0.004,2.6659,0.008
+AID2NWPU,ood_acc,pretraining_control,vit - deit_s,1.2211,-0.4438,2.8861,0.1114,0.9107,0.1114
+AID2NWPU,ood_f1,main,rvit - vit,0.2258,-4.5771,5.0288,0.9024,0.0584,0.9024
+AID2NWPU,ood_f1,main,vit - resnet50,2.0841,-0.743,4.9112,0.1101,0.9153,0.3303
+AID2NWPU,ood_f1,main,rvit - resnet50,2.3099,-1.9937,6.6136,0.2104,0.6664,0.4208
+AID2NWPU,ood_f1,pretraining_control,deit_s - resnet50,1.0914,0.2531,1.9297,0.0225,1.6166,0.0449
+AID2NWPU,ood_f1,pretraining_control,vit - deit_s,0.9927,-1.1649,3.1503,0.2705,0.5713,0.2705
